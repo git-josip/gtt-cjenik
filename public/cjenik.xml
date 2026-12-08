@@ -8,8 +8,8 @@
   <objava>
     <oblik_prodajnog_objekta>internetska trgovina</oblik_prodajnog_objekta>
     <oznaka_objekta>pinepottery.art</oznaka_objekta>
-    <broj_pohrane>51</broj_pohrane>
-    <datum_vrijeme>2026-12-07T13:56:13.489Z</datum_vrijeme>
+    <broj_pohrane>52</broj_pohrane>
+    <datum_vrijeme>2026-12-08T14:43:41.801Z</datum_vrijeme>
   </objava>
   <proizvod>
     <naziv_proizvoda>Beach espresso cup</naziv_proizvoda>
@@ -220,6 +220,19 @@
     <dostupnost>nedostupno</dostupnost>
   </proizvod>
   <proizvod>
+    <naziv_proizvoda>Latte Coral cup without handle</naziv_proizvoda>
+    <sifra_proizvoda>LCC2</sifra_proizvoda>
+    <marka>Pine Pottery</marka>
+    <neto_kolicina_jedinica_mjere>1 kom</neto_kolicina_jedinica_mjere>
+    <cijena_za_jedinicu_mjere>34,00</cijena_za_jedinicu_mjere>
+    <maloprodajna_cijena>34,00</maloprodajna_cijena>
+    <poseban_oblik_prodaje>NE</poseban_oblik_prodaje>
+    <naziv_posebnog_oblika_prodaje></naziv_posebnog_oblika_prodaje>
+    <sidrena_cijena>34,00</sidrena_cijena>
+    <barkod></barkod>
+    <dostupnost>nedostupno</dostupnost>
+  </proizvod>
+  <proizvod>
     <naziv_proizvoda>Latte Sea cup</naziv_proizvoda>
     <sifra_proizvoda>LSC1</sifra_proizvoda>
     <marka>Pine Pottery</marka>
@@ -282,7 +295,7 @@
     <naziv_posebnog_oblika_prodaje></naziv_posebnog_oblika_prodaje>
     <sidrena_cijena>28,00</sidrena_cijena>
     <barkod></barkod>
-    <dostupnost>dostupno</dostupnost>
+    <dostupnost>nedostupno</dostupnost>
   </proizvod>
   <proizvod>
     <naziv_proizvoda>Pine olive oil bottle</naziv_proizvoda>
