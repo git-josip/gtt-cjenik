@@ -8,8 +8,8 @@
   <objava>
     <oblik_prodajnog_objekta>internetska trgovina</oblik_prodajnog_objekta>
     <oznaka_objekta>pinepottery.art</oznaka_objekta>
-    <broj_pohrane>22</broj_pohrane>
-    <datum_vrijeme>2026-10-26T09:12:14.223Z</datum_vrijeme>
+    <broj_pohrane>54</broj_pohrane>
+    <datum_vrijeme>2026-12-10T18:40:17.566Z</datum_vrijeme>
   </objava>
   <proizvod>
     <naziv_proizvoda>Beach espresso cup</naziv_proizvoda>
@@ -22,7 +22,7 @@
     <naziv_posebnog_oblika_prodaje></naziv_posebnog_oblika_prodaje>
     <sidrena_cijena>21,00</sidrena_cijena>
     <barkod></barkod>
-    <dostupnost>dostupno</dostupnost>
+    <dostupnost>nedostupno</dostupnost>
   </proizvod>
   <proizvod>
     <naziv_proizvoda>Capers bowl</naziv_proizvoda>
@@ -38,7 +38,7 @@
     <dostupnost>nedostupno</dostupnost>
   </proizvod>
   <proizvod>
-    <naziv_proizvoda>Capers oil bottle</naziv_proizvoda>
+    <naziv_proizvoda>Capers olive oil bottle</naziv_proizvoda>
     <sifra_proizvoda>COB</sifra_proizvoda>
     <marka>Pine Pottery</marka>
     <neto_kolicina_jedinica_mjere>1 kom</neto_kolicina_jedinica_mjere>
@@ -72,7 +72,7 @@
     <maloprodajna_cijena>29,00</maloprodajna_cijena>
     <poseban_oblik_prodaje>NE</poseban_oblik_prodaje>
     <naziv_posebnog_oblika_prodaje></naziv_posebnog_oblika_prodaje>
-    <sidrena_cijena>28,00</sidrena_cijena>
+    <sidrena_cijena>29,00</sidrena_cijena>
     <barkod></barkod>
     <dostupnost>nedostupno</dostupnost>
   </proizvod>
@@ -85,9 +85,9 @@
     <maloprodajna_cijena>28,00</maloprodajna_cijena>
     <poseban_oblik_prodaje>NE</poseban_oblik_prodaje>
     <naziv_posebnog_oblika_prodaje></naziv_posebnog_oblika_prodaje>
-    <sidrena_cijena>21,00</sidrena_cijena>
+    <sidrena_cijena>28,00</sidrena_cijena>
     <barkod></barkod>
-    <dostupnost>dostupno</dostupnost>
+    <dostupnost>nedostupno</dostupnost>
   </proizvod>
   <proizvod>
     <naziv_proizvoda>Deep Blue bowl</naziv_proizvoda>
@@ -103,7 +103,7 @@
     <dostupnost>dostupno</dostupnost>
   </proizvod>
   <proizvod>
-    <naziv_proizvoda>Deep Blue oil bottle</naziv_proizvoda>
+    <naziv_proizvoda>Deep Blue olive oil bottle</naziv_proizvoda>
     <sifra_proizvoda>DBOB</sifra_proizvoda>
     <marka>Pine Pottery</marka>
     <neto_kolicina_jedinica_mjere>1 kom</neto_kolicina_jedinica_mjere>
@@ -142,7 +142,33 @@
     <dostupnost>nedostupno</dostupnost>
   </proizvod>
   <proizvod>
-    <naziv_proizvoda>Green Pine oil bottle</naziv_proizvoda>
+    <naziv_proizvoda>Deep Blue vase – large</naziv_proizvoda>
+    <sifra_proizvoda>DBVL</sifra_proizvoda>
+    <marka>Pine Pottery</marka>
+    <neto_kolicina_jedinica_mjere>1 kom</neto_kolicina_jedinica_mjere>
+    <cijena_za_jedinicu_mjere>123,00</cijena_za_jedinicu_mjere>
+    <maloprodajna_cijena>123,00</maloprodajna_cijena>
+    <poseban_oblik_prodaje>NE</poseban_oblik_prodaje>
+    <naziv_posebnog_oblika_prodaje></naziv_posebnog_oblika_prodaje>
+    <sidrena_cijena>123,00</sidrena_cijena>
+    <barkod></barkod>
+    <dostupnost>nedostupno</dostupnost>
+  </proizvod>
+  <proizvod>
+    <naziv_proizvoda>Gomila jar</naziv_proizvoda>
+    <sifra_proizvoda>JGO</sifra_proizvoda>
+    <marka>Pine Pottery</marka>
+    <neto_kolicina_jedinica_mjere>1 kom</neto_kolicina_jedinica_mjere>
+    <cijena_za_jedinicu_mjere>82,00</cijena_za_jedinicu_mjere>
+    <maloprodajna_cijena>82,00</maloprodajna_cijena>
+    <poseban_oblik_prodaje>NE</poseban_oblik_prodaje>
+    <naziv_posebnog_oblika_prodaje></naziv_posebnog_oblika_prodaje>
+    <sidrena_cijena>82,00</sidrena_cijena>
+    <barkod></barkod>
+    <dostupnost>nedostupno</dostupnost>
+  </proizvod>
+  <proizvod>
+    <naziv_proizvoda>Green Pine olive oil bottle</naziv_proizvoda>
     <sifra_proizvoda>POB2</sifra_proizvoda>
     <marka>Pine Pottery</marka>
     <neto_kolicina_jedinica_mjere>1 kom</neto_kolicina_jedinica_mjere>
@@ -168,6 +194,19 @@
     <dostupnost>nedostupno</dostupnost>
   </proizvod>
   <proizvod>
+    <naziv_proizvoda>Latte Christmas cup</naziv_proizvoda>
+    <sifra_proizvoda>LCHC</sifra_proizvoda>
+    <marka>Pine Pottery</marka>
+    <neto_kolicina_jedinica_mjere>1 kom</neto_kolicina_jedinica_mjere>
+    <cijena_za_jedinicu_mjere>35,00</cijena_za_jedinicu_mjere>
+    <maloprodajna_cijena>35,00</maloprodajna_cijena>
+    <poseban_oblik_prodaje>NE</poseban_oblik_prodaje>
+    <naziv_posebnog_oblika_prodaje></naziv_posebnog_oblika_prodaje>
+    <sidrena_cijena>35,00</sidrena_cijena>
+    <barkod></barkod>
+    <dostupnost>nedostupno</dostupnost>
+  </proizvod>
+  <proizvod>
     <naziv_proizvoda>Latte Coral cup</naziv_proizvoda>
     <sifra_proizvoda>LCC</sifra_proizvoda>
     <marka>Pine Pottery</marka>
@@ -178,7 +217,20 @@
     <naziv_posebnog_oblika_prodaje></naziv_posebnog_oblika_prodaje>
     <sidrena_cijena>35,00</sidrena_cijena>
     <barkod></barkod>
-    <dostupnost>dostupno</dostupnost>
+    <dostupnost>nedostupno</dostupnost>
+  </proizvod>
+  <proizvod>
+    <naziv_proizvoda>Latte Coral cup without handle</naziv_proizvoda>
+    <sifra_proizvoda>LCC2</sifra_proizvoda>
+    <marka>Pine Pottery</marka>
+    <neto_kolicina_jedinica_mjere>1 kom</neto_kolicina_jedinica_mjere>
+    <cijena_za_jedinicu_mjere>34,00</cijena_za_jedinicu_mjere>
+    <maloprodajna_cijena>34,00</maloprodajna_cijena>
+    <poseban_oblik_prodaje>NE</poseban_oblik_prodaje>
+    <naziv_posebnog_oblika_prodaje></naziv_posebnog_oblika_prodaje>
+    <sidrena_cijena>34,00</sidrena_cijena>
+    <barkod></barkod>
+    <dostupnost>nedostupno</dostupnost>
   </proizvod>
   <proizvod>
     <naziv_proizvoda>Latte Sea cup</naziv_proizvoda>
@@ -191,23 +243,23 @@
     <naziv_posebnog_oblika_prodaje></naziv_posebnog_oblika_prodaje>
     <sidrena_cijena>33,00</sidrena_cijena>
     <barkod></barkod>
-    <dostupnost>dostupno</dostupnost>
+    <dostupnost>nedostupno</dostupnost>
   </proizvod>
   <proizvod>
-    <naziv_proizvoda>Latte Waves cup</naziv_proizvoda>
-    <sifra_proizvoda>LWC1</sifra_proizvoda>
+    <naziv_proizvoda>Latte Waves cup without handle</naziv_proizvoda>
+    <sifra_proizvoda>LWC2</sifra_proizvoda>
     <marka>Pine Pottery</marka>
     <neto_kolicina_jedinica_mjere>1 kom</neto_kolicina_jedinica_mjere>
-    <cijena_za_jedinicu_mjere>35,00</cijena_za_jedinicu_mjere>
-    <maloprodajna_cijena>35,00</maloprodajna_cijena>
+    <cijena_za_jedinicu_mjere>34,00</cijena_za_jedinicu_mjere>
+    <maloprodajna_cijena>34,00</maloprodajna_cijena>
     <poseban_oblik_prodaje>NE</poseban_oblik_prodaje>
     <naziv_posebnog_oblika_prodaje></naziv_posebnog_oblika_prodaje>
-    <sidrena_cijena>35,00</sidrena_cijena>
+    <sidrena_cijena>34,00</sidrena_cijena>
     <barkod></barkod>
-    <dostupnost>dostupno</dostupnost>
+    <dostupnost>nedostupno</dostupnost>
   </proizvod>
   <proizvod>
-    <naziv_proizvoda>Lavender oil bottle</naziv_proizvoda>
+    <naziv_proizvoda>Lavender olive oil bottle</naziv_proizvoda>
     <sifra_proizvoda>LOB</sifra_proizvoda>
     <marka>Pine Pottery</marka>
     <neto_kolicina_jedinica_mjere>1 kom</neto_kolicina_jedinica_mjere>
@@ -217,7 +269,7 @@
     <naziv_posebnog_oblika_prodaje></naziv_posebnog_oblika_prodaje>
     <sidrena_cijena>80,00</sidrena_cijena>
     <barkod></barkod>
-    <dostupnost>dostupno</dostupnost>
+    <dostupnost>nedostupno</dostupnost>
   </proizvod>
   <proizvod>
     <naziv_proizvoda>Olive oil bottle</naziv_proizvoda>
@@ -243,10 +295,10 @@
     <naziv_posebnog_oblika_prodaje></naziv_posebnog_oblika_prodaje>
     <sidrena_cijena>28,00</sidrena_cijena>
     <barkod></barkod>
-    <dostupnost>dostupno</dostupnost>
+    <dostupnost>nedostupno</dostupnost>
   </proizvod>
   <proizvod>
-    <naziv_proizvoda>Pine oil bottle</naziv_proizvoda>
+    <naziv_proizvoda>Pine olive oil bottle</naziv_proizvoda>
     <sifra_proizvoda>POB1</sifra_proizvoda>
     <marka>Pine Pottery</marka>
     <neto_kolicina_jedinica_mjere>1 kom</neto_kolicina_jedinica_mjere>
@@ -337,7 +389,7 @@
     <dostupnost>nedostupno</dostupnost>
   </proizvod>
   <proizvod>
-    <naziv_proizvoda>Rosemary oil bottle</naziv_proizvoda>
+    <naziv_proizvoda>Rosemary olive oil bottle</naziv_proizvoda>
     <sifra_proizvoda>ROB</sifra_proizvoda>
     <marka>Pine Pottery</marka>
     <neto_kolicina_jedinica_mjere>1 kom</neto_kolicina_jedinica_mjere>
@@ -373,7 +425,7 @@
     <naziv_posebnog_oblika_prodaje></naziv_posebnog_oblika_prodaje>
     <sidrena_cijena>35,00</sidrena_cijena>
     <barkod></barkod>
-    <dostupnost>dostupno</dostupnost>
+    <dostupnost>nedostupno</dostupnost>
   </proizvod>
   <proizvod>
     <naziv_proizvoda>Sea cake stand</naziv_proizvoda>
@@ -386,7 +438,20 @@
     <naziv_posebnog_oblika_prodaje></naziv_posebnog_oblika_prodaje>
     <sidrena_cijena>45,00</sidrena_cijena>
     <barkod></barkod>
-    <dostupnost>dostupno</dostupnost>
+    <dostupnost>nedostupno</dostupnost>
+  </proizvod>
+  <proizvod>
+    <naziv_proizvoda>Sea jar</naziv_proizvoda>
+    <sifra_proizvoda>JSE</sifra_proizvoda>
+    <marka>Pine Pottery</marka>
+    <neto_kolicina_jedinica_mjere>1 kom</neto_kolicina_jedinica_mjere>
+    <cijena_za_jedinicu_mjere>63,00</cijena_za_jedinicu_mjere>
+    <maloprodajna_cijena>63,00</maloprodajna_cijena>
+    <poseban_oblik_prodaje>NE</poseban_oblik_prodaje>
+    <naziv_posebnog_oblika_prodaje></naziv_posebnog_oblika_prodaje>
+    <sidrena_cijena>63,00</sidrena_cijena>
+    <barkod></barkod>
+    <dostupnost>nedostupno</dostupnost>
   </proizvod>
   <proizvod>
     <naziv_proizvoda>Sea plate</naziv_proizvoda>
@@ -399,19 +464,6 @@
     <naziv_posebnog_oblika_prodaje></naziv_posebnog_oblika_prodaje>
     <sidrena_cijena>29,00</sidrena_cijena>
     <barkod></barkod>
-    <dostupnost>dostupno</dostupnost>
-  </proizvod>
-  <proizvod>
-    <naziv_proizvoda>Suhozid jar</naziv_proizvoda>
-    <sifra_proizvoda>JS</sifra_proizvoda>
-    <marka>Pine Pottery</marka>
-    <neto_kolicina_jedinica_mjere>1 kom</neto_kolicina_jedinica_mjere>
-    <cijena_za_jedinicu_mjere>75,00</cijena_za_jedinicu_mjere>
-    <maloprodajna_cijena>75,00</maloprodajna_cijena>
-    <poseban_oblik_prodaje>NE</poseban_oblik_prodaje>
-    <naziv_posebnog_oblika_prodaje></naziv_posebnog_oblika_prodaje>
-    <sidrena_cijena>75,00</sidrena_cijena>
-    <barkod></barkod>
     <dostupnost>nedostupno</dostupnost>
   </proizvod>
   <proizvod>
@@ -423,12 +475,12 @@
     <maloprodajna_cijena>28,00</maloprodajna_cijena>
     <poseban_oblik_prodaje>NE</poseban_oblik_prodaje>
     <naziv_posebnog_oblika_prodaje></naziv_posebnog_oblika_prodaje>
-    <sidrena_cijena>21,00</sidrena_cijena>
+    <sidrena_cijena>28,00</sidrena_cijena>
     <barkod></barkod>
     <dostupnost>dostupno</dostupnost>
   </proizvod>
   <proizvod>
-    <naziv_proizvoda>Waves oil bottle</naziv_proizvoda>
+    <naziv_proizvoda>Waves olive oil bottle</naziv_proizvoda>
     <sifra_proizvoda>WOB</sifra_proizvoda>
     <marka>Pine Pottery</marka>
     <neto_kolicina_jedinica_mjere>1 kom</neto_kolicina_jedinica_mjere>
