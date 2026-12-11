@@ -8,8 +8,8 @@
   <objava>
     <oblik_prodajnog_objekta>internetska trgovina</oblik_prodajnog_objekta>
     <oznaka_objekta>pinepottery.art</oznaka_objekta>
-    <broj_pohrane>54</broj_pohrane>
-    <datum_vrijeme>2026-12-10T18:40:17.566Z</datum_vrijeme>
+    <broj_pohrane>55</broj_pohrane>
+    <datum_vrijeme>2026-12-11T19:55:21.539Z</datum_vrijeme>
   </objava>
   <proizvod>
     <naziv_proizvoda>Beach espresso cup</naziv_proizvoda>
@@ -35,7 +35,7 @@
     <naziv_posebnog_oblika_prodaje></naziv_posebnog_oblika_prodaje>
     <sidrena_cijena>60,00</sidrena_cijena>
     <barkod></barkod>
-    <dostupnost>nedostupno</dostupnost>
+    <dostupnost>dostupno</dostupnost>
   </proizvod>
   <proizvod>
     <naziv_proizvoda>Capers olive oil bottle</naziv_proizvoda>
@@ -48,7 +48,7 @@
     <naziv_posebnog_oblika_prodaje></naziv_posebnog_oblika_prodaje>
     <sidrena_cijena>80,00</sidrena_cijena>
     <barkod></barkod>
-    <dostupnost>nedostupno</dostupnost>
+    <dostupnost>dostupno</dostupnost>
   </proizvod>
   <proizvod>
     <naziv_proizvoda>Capers plate</naziv_proizvoda>
@@ -61,7 +61,7 @@
     <naziv_posebnog_oblika_prodaje></naziv_posebnog_oblika_prodaje>
     <sidrena_cijena>45,00</sidrena_cijena>
     <barkod></barkod>
-    <dostupnost>nedostupno</dostupnost>
+    <dostupnost>dostupno</dostupnost>
   </proizvod>
   <proizvod>
     <naziv_proizvoda>Capers serving bowl</naziv_proizvoda>
@@ -87,7 +87,7 @@
     <naziv_posebnog_oblika_prodaje></naziv_posebnog_oblika_prodaje>
     <sidrena_cijena>28,00</sidrena_cijena>
     <barkod></barkod>
-    <dostupnost>nedostupno</dostupnost>
+    <dostupnost>dostupno</dostupnost>
   </proizvod>
   <proizvod>
     <naziv_proizvoda>Deep Blue bowl</naziv_proizvoda>
@@ -113,7 +113,7 @@
     <naziv_posebnog_oblika_prodaje></naziv_posebnog_oblika_prodaje>
     <sidrena_cijena>70,00</sidrena_cijena>
     <barkod></barkod>
-    <dostupnost>nedostupno</dostupnost>
+    <dostupnost>dostupno</dostupnost>
   </proizvod>
   <proizvod>
     <naziv_proizvoda>Deep Blue plate</naziv_proizvoda>
@@ -126,7 +126,7 @@
     <naziv_posebnog_oblika_prodaje></naziv_posebnog_oblika_prodaje>
     <sidrena_cijena>45,00</sidrena_cijena>
     <barkod></barkod>
-    <dostupnost>nedostupno</dostupnost>
+    <dostupnost>dostupno</dostupnost>
   </proizvod>
   <proizvod>
     <naziv_proizvoda>Deep Blue vase</naziv_proizvoda>
@@ -152,7 +152,7 @@
     <naziv_posebnog_oblika_prodaje></naziv_posebnog_oblika_prodaje>
     <sidrena_cijena>123,00</sidrena_cijena>
     <barkod></barkod>
-    <dostupnost>nedostupno</dostupnost>
+    <dostupnost>dostupno</dostupnost>
   </proizvod>
   <proizvod>
     <naziv_proizvoda>Gomila jar</naziv_proizvoda>
@@ -165,7 +165,7 @@
     <naziv_posebnog_oblika_prodaje></naziv_posebnog_oblika_prodaje>
     <sidrena_cijena>82,00</sidrena_cijena>
     <barkod></barkod>
-    <dostupnost>nedostupno</dostupnost>
+    <dostupnost>dostupno</dostupnost>
   </proizvod>
   <proizvod>
     <naziv_proizvoda>Green Pine olive oil bottle</naziv_proizvoda>
@@ -191,7 +191,7 @@
     <naziv_posebnog_oblika_prodaje></naziv_posebnog_oblika_prodaje>
     <sidrena_cijena>75,00</sidrena_cijena>
     <barkod></barkod>
-    <dostupnost>nedostupno</dostupnost>
+    <dostupnost>dostupno</dostupnost>
   </proizvod>
   <proizvod>
     <naziv_proizvoda>Latte Christmas cup</naziv_proizvoda>
@@ -230,7 +230,7 @@
     <naziv_posebnog_oblika_prodaje></naziv_posebnog_oblika_prodaje>
     <sidrena_cijena>34,00</sidrena_cijena>
     <barkod></barkod>
-    <dostupnost>nedostupno</dostupnost>
+    <dostupnost>dostupno</dostupnost>
   </proizvod>
   <proizvod>
     <naziv_proizvoda>Latte Sea cup</naziv_proizvoda>
@@ -308,7 +308,7 @@
     <naziv_posebnog_oblika_prodaje></naziv_posebnog_oblika_prodaje>
     <sidrena_cijena>70,00</sidrena_cijena>
     <barkod></barkod>
-    <dostupnost>nedostupno</dostupnost>
+    <dostupnost>dostupno</dostupnost>
   </proizvod>
   <proizvod>
     <naziv_proizvoda>Pine Pottery gift card - 25 €</naziv_proizvoda>
@@ -386,7 +386,7 @@
     <naziv_posebnog_oblika_prodaje></naziv_posebnog_oblika_prodaje>
     <sidrena_cijena>50,00</sidrena_cijena>
     <barkod></barkod>
-    <dostupnost>nedostupno</dostupnost>
+    <dostupnost>dostupno</dostupnost>
   </proizvod>
   <proizvod>
     <naziv_proizvoda>Rosemary olive oil bottle</naziv_proizvoda>
@@ -412,7 +412,7 @@
     <naziv_posebnog_oblika_prodaje></naziv_posebnog_oblika_prodaje>
     <sidrena_cijena>35,00</sidrena_cijena>
     <barkod></barkod>
-    <dostupnost>nedostupno</dostupnost>
+    <dostupnost>dostupno</dostupnost>
   </proizvod>
   <proizvod>
     <naziv_proizvoda>Sea bowl</naziv_proizvoda>
@@ -425,7 +425,7 @@
     <naziv_posebnog_oblika_prodaje></naziv_posebnog_oblika_prodaje>
     <sidrena_cijena>35,00</sidrena_cijena>
     <barkod></barkod>
-    <dostupnost>nedostupno</dostupnost>
+    <dostupnost>dostupno</dostupnost>
   </proizvod>
   <proizvod>
     <naziv_proizvoda>Sea cake stand</naziv_proizvoda>
@@ -464,7 +464,7 @@
     <naziv_posebnog_oblika_prodaje></naziv_posebnog_oblika_prodaje>
     <sidrena_cijena>29,00</sidrena_cijena>
     <barkod></barkod>
-    <dostupnost>nedostupno</dostupnost>
+    <dostupnost>dostupno</dostupnost>
   </proizvod>
   <proizvod>
     <naziv_proizvoda>Waves espresso cup</naziv_proizvoda>
@@ -477,7 +477,7 @@
     <naziv_posebnog_oblika_prodaje></naziv_posebnog_oblika_prodaje>
     <sidrena_cijena>28,00</sidrena_cijena>
     <barkod></barkod>
-    <dostupnost>dostupno</dostupnost>
+    <dostupnost>nedostupno</dostupnost>
   </proizvod>
   <proizvod>
     <naziv_proizvoda>Waves olive oil bottle</naziv_proizvoda>
@@ -490,6 +490,6 @@
     <naziv_posebnog_oblika_prodaje></naziv_posebnog_oblika_prodaje>
     <sidrena_cijena>70,00</sidrena_cijena>
     <barkod></barkod>
-    <dostupnost>nedostupno</dostupnost>
+    <dostupnost>dostupno</dostupnost>
   </proizvod>
 </cjenik>
